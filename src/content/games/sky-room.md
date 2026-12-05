@@ -17,7 +17,8 @@ sessionLength: 3–5 min
 platforms: [web]
 playUrl: https://kumoplay.github.io/sky-room/
 sourceUrl: https://github.com/KumoPlay/sky-room
-status: coming-soon
+status: live
+releaseDate: 2026-12-05
 tags: [cozy, unpacking, decorating, relaxing]
 ---
 
