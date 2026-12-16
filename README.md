@@ -17,6 +17,7 @@ Built with [Astro](https://astro.build) as a static site and published to GitHub
 | [Peek-a-Kumo](https://kumoplay.github.io/games/peek-a-kumo/): a cozy hidden-object game in a little town on the clouds | 2026-11-21 | [Play](https://kumoplay.github.io/peek-a-kumo/) | [KumoPlay/peek-a-kumo](https://github.com/KumoPlay/peek-a-kumo) |
 | [Bubble Pop](https://kumoplay.github.io/games/bubble-pop/): a cozy pocket fidget toy: pop bubble wrap, blow soap bubbles, squish a cloud | 2026-11-21 | [Play](https://kumoplay.github.io/bubble-pop/) | [KumoPlay/bubble-pop](https://github.com/KumoPlay/bubble-pop) |
 | [Sky Room](https://kumoplay.github.io/games/sky-room/): a cozy unpacking-and-arranging game in a little town on the clouds (newest) | 2026-12-05 | [Play](https://kumoplay.github.io/sky-room/) | [KumoPlay/sky-room](https://github.com/KumoPlay/sky-room) |
+| [Piece of Sky](https://kumoplay.github.io/games/piece-of-sky/): a cozy jigsaw puzzle game with pictures from a little town on the clouds (coming soon) | Coming soon | [Play](https://kumoplay.github.io/piece-of-sky/) | [KumoPlay/piece-of-sky](https://github.com/KumoPlay/piece-of-sky) |
 
 Each game lives in its own repository and is published at `kumoplay.github.io/<slug>/`. This site lists them from the files in `src/content/games/`, so this table is only a quick overview. Add a row here when you add a game.
 
